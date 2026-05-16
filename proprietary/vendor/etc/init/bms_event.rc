@@ -1,0 +1,19 @@
+on late-fs
+    chmod 0440 /sys/devices/virtual/hw_power/power_event/connect_state
+    chown system system /sys/devices/virtual/hw_power/power_event/connect_state
+
+    start bms_event
+
+service bms_event /vendor/bin/bms_event
+    user system
+    group system
+    disabled
+
+on property:vendor.bms_event=init
+    start bms_heating
+
+on property:vendor.bms_event=start
+    start bms_heating
+
+on property:vendor.bms_event=stop
+    stop bms_heating
