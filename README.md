@@ -14,8 +14,8 @@
 | Storage | 64/128GB (eMMC) |
 | Wi-Fi | HiSilicon Hi1102 (+ BCM43455 on some variants) |
 | Bluetooth | Hi1102 integrated |
-| NFC | Yes |
-| IR Blaster | Yes |
+| NFC | Yes (on some variants) |
+| IR Blaster | Yes (only in software) |
 | Fingerprint | Side-mounted |
 | Face unlock | Yes (software) |
 | DRM | Widevine L1 + ClearKey |
