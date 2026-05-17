@@ -1,7 +1,7 @@
 ### What is NOT included (and why)
 - **Kernel source** — must come from Huawei's open source release or boot.img extraction. Not in vendor/system partitions.
 - **vendor/bin executables** — read-only on this device, could not be extracted. will need to either extract these from a different firmware method or pull from a similar device (P Smart 2019 / marie).
-- **vendor/firmware** — Wi-Fi (hi1102) and BT firmware blobs.
+- **vendor/firmware** — Wi-Fi (hi1102) and BT firmware blobs. Read-only
 ## Hardware Quick Reference
 
 | Component | Details |
